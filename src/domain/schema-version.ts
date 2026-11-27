@@ -1,0 +1,1 @@
+export const INGEST_SCHEMA_VERSION = '2026-04-01';

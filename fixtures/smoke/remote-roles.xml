@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Example Remote Roles</title>
+    <link>https://feed.example.org/</link>
+    <description>Invented feed for the smoke test</description>
+    <item>
+      <title>Quillfeather Labs, Inc.: Backend Engineer</title>
+      <link>https://feed.example.org/roles/1</link>
+      <guid>https://feed.example.org/roles/1</guid>
+      <pubDate>Wed, 14 Jan 2026 18:00:00 GMT</pubDate>
+      <region>Germany</region>
+      <category>Full-Time</category>
+      <description><![CDATA[<p>Services for parcel tracking. Work from anywhere in the country.</p>]]></description>
+    </item>
+    <item>
+      <title>Quillfeather Labs: Data Engineer</title>
+      <link>https://feed.example.org/roles/2</link>
+      <guid>https://feed.example.org/roles/2</guid>
+      <pubDate>Tue, 13 Jan 2026 12:00:00 GMT</pubDate>
+      <region>Germany</region>
+      <category>Full-Time</category>
+      <description><![CDATA[<p>Pipelines for weekly reports.</p>]]></description>
+    </item>
+    <item>
+      <title>Brindlewick Systems: Site Reliability Engineer</title>
+      <link>https://feed.example.org/roles/3</link>
+      <guid>https://feed.example.org/roles/3</guid>
+      <pubDate>Tue, 13 Jan 2026 07:00:00 GMT</pubDate>
+      <region>Anywhere in the World</region>
+      <category>Full-Time</category>
+      <description><![CDATA[<p>Keep our booking platform healthy.</p>]]></description>
+    </item>
+    <item>
+      <title>Brindlewick Systems: Mobile Developer</title>
+      <link>https://feed.example.org/roles/4</link>
+      <guid>https://feed.example.org/roles/4</guid>
+      <pubDate>Fri, 09 Jan 2026 11:00:00 GMT</pubDate>
+      <region>Europe</region>
+      <category>Contract</category>
+      <description><![CDATA[<p>A short project on our mobile application.</p>]]></description>
+    </item>
+    <item>
+      <title>Oakhollow Analytics: Analytics Engineer</title>
+      <link>https://feed.example.org/roles/5</link>
+      <guid>https://feed.example.org/roles/5</guid>
+      <pubDate>Mon, 12 Jan 2026 10:00:00 GMT</pubDate>
+      <region>Europe</region>
+      <category>Full-Time</category>
+      <description><![CDATA[<p>Turn raw events into tables people can use.</p>]]></description>
+    </item>
+  </channel>
+</rss>

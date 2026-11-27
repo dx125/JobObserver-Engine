@@ -1,0 +1,46 @@
+{
+  "postings": [
+    {
+      "id": 101,
+      "title": "Backend Engineer",
+      "updated_at": "2026-01-14T09:00:00Z",
+      "url": "https://quillfeather.example.com/careers/101",
+      "location": { "name": "Remote - Germany" },
+      "metadata": [{ "name": "Employment type", "value": "Full-time" }],
+      "body_html": "&lt;p&gt;Build the services behind our parcel tracking tools.&lt;/p&gt;&lt;p&gt;Salary: EUR 70,000 - 90,000&lt;/p&gt;"
+    },
+    {
+      "id": 102,
+      "title": "Data Engineer",
+      "updated_at": "2026-01-13T08:00:00Z",
+      "url": "https://quillfeather.example.com/careers/102",
+      "location": { "name": "Berlin, Germany" },
+      "metadata": [{ "name": "Employment type", "value": "Full-time" }],
+      "body_html": "&lt;p&gt;Own the pipelines that feed our weekly reports.&lt;/p&gt;"
+    },
+    {
+      "id": 103,
+      "title": "QA Engineer",
+      "updated_at": "2026-01-08T10:00:00Z",
+      "url": "https://quillfeather.example.com/careers/103",
+      "location": { "name": "Remote - Europe" },
+      "body_html": "&lt;p&gt;Design test plans for our web applications.&lt;/p&gt;"
+    },
+    {
+      "id": 104,
+      "title": "Frontend Developer",
+      "updated_at": "2026-01-14T16:00:00Z",
+      "url": "https://quillfeather.example.com/careers/104",
+      "location": { "name": "Lisbon, Portugal" },
+      "body_html": "&lt;p&gt;Work on the customer dashboard in TypeScript.&lt;/p&gt;"
+    },
+    {
+      "id": 105,
+      "title": "Platform Engineer",
+      "updated_at": "2025-12-20T10:00:00Z",
+      "url": "https://quillfeather.example.com/careers/105",
+      "location": { "name": "Berlin, Germany" },
+      "body_html": "&lt;p&gt;An older opening that is already past the age limit.&lt;/p&gt;"
+    }
+  ]
+}

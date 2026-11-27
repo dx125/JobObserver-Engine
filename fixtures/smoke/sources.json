@@ -1,0 +1,17 @@
+[
+  {
+    "connector_id": "ats_json",
+    "instance_key": "quillfeather",
+    "config": { "file": "quillfeather-board.json", "board_id": "quillfeather", "company_name": "Quillfeather Labs" }
+  },
+  {
+    "connector_id": "rss_feed",
+    "instance_key": "remote-roles",
+    "config": { "file": "remote-roles.xml" }
+  },
+  {
+    "connector_id": "chat_post",
+    "instance_key": "example_jobs",
+    "config": { "file": "example-jobs-channel.json", "channel": "example_jobs" }
+  }
+]

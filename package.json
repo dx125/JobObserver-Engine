@@ -1,0 +1,30 @@
+{
+  "name": "jobobserver-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Job posting ingestion, deduplication and expiry engine on PostgreSQL",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test \"dist/test/unit/*.test.js\"",
+    "smoke": "npm run build && node --test \"dist/test/smoke/*.test.js\"",
+    "ingest": "node dist/src/cli/ingest.js",
+    "expire": "node dist/src/cli/expire.js",
+    "db:up": "bash scripts/db-up.sh",
+    "db:down": "bash scripts/db-down.sh",
+    "db:reset": "bash scripts/db-reset.sh"
+  },
+  "dependencies": {
+    "fast-xml-parser": "4.5.6",
+    "pg": "8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/pg": "8.11.10",
+    "typescript": "5.6.3"
+  }
+}
